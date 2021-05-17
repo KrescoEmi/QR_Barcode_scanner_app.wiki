@@ -22,7 +22,7 @@ In urma scanarii, conform codului in josul imaginii va fi afisat link-ul catre p
 
 ***
 Etichete de test:
-
+![Label_472790.jpg](https://github.com/KrescoEmi/QR_Barcode_scanner_app/blob/main/Label_472790.jpg)
 
 
 
